@@ -6,7 +6,7 @@ Este programa foi Escrito em Delphi em 2005/6, exclusivamente para Windows.
 Citação: CAMARGO, M.G. **SysGran**: um sistema de código aberto para análises granulométricas do sedimento. Revista Brasileira de Geociências, v. 36, n. 2, p. 371-378, 2006.
 
 Para instalar o SysGram 3.0, use os arquivos de instalação em
-https://github.com/mauricio-camargo/SysGran3/blob/main/sysgran3_Install.zip
+https://github.com/mauricio-camargo/SysGran3/sysgran3_Install.zip
 
 Existe uma versão Sysgran 4.0, embora com as mesmas funcionalidades da versão 3.0, que funciona em Windows e Linux:
 https://github.com/mauricio-camargo/sysgran4
